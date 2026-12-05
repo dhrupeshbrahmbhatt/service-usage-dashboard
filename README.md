@@ -102,7 +102,7 @@ CI runs the tests on every push, and GitHub Pages deploys only if they pass (`.g
 
 ## Stack
 
-Node 26 LTS · Express 5 (the only runtime dependency) · vanilla ES modules · hand-written SVG charts · `node:test` · GitHub Actions + Pages. Fonts: Geist and Geist Mono (Google Fonts).
+Node 26 LTS · Express 5 (the only runtime dependency) · vanilla ES modules · hand-written SVG charts · `node:test` · GitHub Actions + Pages. Fonts: IBM Plex Sans and IBM Plex Mono (Google Fonts).
 
 The page has no front-end framework, chart library or bundler. For a single page that loads instantly, that's less to install and less to break.
 
