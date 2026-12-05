@@ -1,0 +1,20 @@
+{
+  "name": "service-usage-dashboard",
+  "version": "1.0.0",
+  "description": "Morning dashboard for an operations lead: 30 days of usage across 8 services.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "build": "node scripts/build-static.js",
+    "preview": "node scripts/build-static.js && node scripts/serve-static.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
