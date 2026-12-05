@@ -25,31 +25,6 @@
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --bg: #0d0e10;
-    --surface: #15171a;
-    --surface-2: #1c1f23;
-    --border: #25282d;
-    --border-strong: #33373d;
-    --text: #ececea;
-    --text-2: #b4b5b1;
-    --muted: #84868a;
-    --accent: #7b9bff;
-    --accent-soft: #1b2340;
-    --crit: #ff7466;
-    --crit-soft: #35181a;
-    --warn: #f2b33d;
-    --warn-soft: #33270f;
-    --ok: #4fca7f;
-    --ok-soft: #12291b;
-    --grid: #202328;
-    --series-muted: #43474e;
-    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
-    color-scheme: dark;
-  }
-}
-
 :root[data-theme='dark'] {
   --bg: #0d0e10;
   --surface: #15171a;
@@ -152,10 +127,6 @@ button, input, select { font: inherit; color: inherit; }
 .icon--moon { display: none; }
 :root[data-theme='dark'] .icon--sun { display: none; }
 :root[data-theme='dark'] .icon--moon { display: block; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) .icon--sun { display: none; }
-  :root:not([data-theme='light']) .icon--moon { display: block; }
-}
 
 /* ---------- Filters ---------- */
 
